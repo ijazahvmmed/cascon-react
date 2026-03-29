@@ -1,0 +1,16 @@
+export const clients = [
+  { name: 'Vibezon', tags: ['shopify', 'ai-media', 'cro'], region: 'INDIA', image: '/vibezon_testi.jpg', externalUrl: 'https://www.thevibezon.com/' },
+  { name: 'Bagus', tags: ['shopify', 'ai-photography', 'content', 'seo-aeo'], region: 'INDIA', image: '/bagus_testi.jpg', externalUrl: 'https://www.bagus.in/' },
+  { name: 'Car Supply', tags: ['shopify', 'ai-media', 'cro', 'seo-aeo'], region: 'INDIA', image: '/carsupply_testi.jpg', externalUrl: 'https://mycarsupply.shop/' },
+  { name: 'Hanbee', tags: ['shopify', 'ai-photography'], region: 'INDIA', image: '/hanbee_testi.jpg', externalUrl: 'https://myhanbee.myshopify.com/' },
+  { name: 'Reborn Co', tags: ['shopify', 'cro'], region: 'INDIA', image: '/reborn_testi.jpg', externalUrl: 'https://thereborncompany.com/' },
+  { name: 'Rewise', tags: ['shopify', 'ai-photography', 'content', 'cro'], region: 'INDIA', image: '/rewise_testi.jpg', externalUrl: 'https://myrewise.shop/' },
+  { name: 'Pinoy Grocers', tags: ['shopify', 'cro'], region: 'QATAR', image: null, externalUrl: null },
+  { name: 'Mehndi Online', tags: ['shopify', 'cro'], region: 'INDIA', image: null, externalUrl: null },
+  { name: 'Jerso', tags: ['shopify', 'cro'], region: 'INDIA', image: null, externalUrl: null },
+  { name: 'Clipston Elevators', tags: ['performance-marketing', 'ai-media'], region: 'UAE', image: null, externalUrl: null },
+  { name: 'Clipston Engineering', tags: ['performance-marketing'], region: 'UAE', image: null, externalUrl: null },
+  { name: 'Benair HVAC', tags: ['performance-marketing', 'content'], region: 'UAE', image: null, externalUrl: null },
+  { name: 'Pureline Fiberglass', tags: ['performance-marketing'], region: 'UAE', image: null, externalUrl: null },
+  { name: 'Antigravuty', tags: ['automation'], region: 'INDIA', image: null, externalUrl: null },
+];

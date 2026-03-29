@@ -3070,3 +3070,47 @@ ol {
 .fade-up {
   will-change: transform, opacity;
 }
+
+/* ===========================
+   MOBILE HERO & HEADER FIXES
+   (Targeting max-width: 768px)
+   =========================== */
+@media (max-width: 768px) {
+  .hero--immersive .hero-content--centered {
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    text-align: center !important;
+    width: 85% !important;
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  .hero--immersive .hero-title {
+    text-align: center !important;
+    width: 100% !important;
+    font-size: 32px !important;
+    line-height: 1.2 !important;
+  }
+
+  .hero-cta-pill {
+    margin-top: 0 !important; /* Centering moves it enough */
+    gap: 0 !important;
+  }
+
+  .hamburger-line {
+    background: #0a0a0a !important;
+    transition: background 0.3s ease !important;
+  }
+
+  [data-page="home"] .site-header:not(.scrolled) .hamburger-line {
+    background: #ffffff !important;
+  }
+}
+
